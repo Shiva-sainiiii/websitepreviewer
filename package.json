@@ -1,0 +1,12 @@
+{
+  "name": "site-preview",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "153.0.0",
+    "puppeteer-core": "25.19.0"
+  }
+}
